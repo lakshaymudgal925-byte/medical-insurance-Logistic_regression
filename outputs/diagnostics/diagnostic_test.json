@@ -1,0 +1,7 @@
+{
+  "breusch_pagan": 73.64304294404741,
+  "breusch_pagan_p_value": 9.360116729963886e-18,
+  "shapiro_statistic": 0.8943999203625853,
+  "shapiro_p_value": 1.8557165008990392e-26,
+  "condition_number_transformed_X": 3.124378517855182
+}

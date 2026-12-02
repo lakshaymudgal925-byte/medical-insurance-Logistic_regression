@@ -1,0 +1,9 @@
+feature,VIF
+categorical__region_southeast,1.6132848077019843
+categorical__region_southwest,1.5152456713881994
+categorical__region_northwest,1.4931593187489327
+numeric__bmi,1.0949862974129136
+numeric__age,1.0230837154321881
+categorical__smoker_yes,1.0117028992995516
+categorical__sex_male,1.0063033661502467
+numeric__children,1.0056433213891371

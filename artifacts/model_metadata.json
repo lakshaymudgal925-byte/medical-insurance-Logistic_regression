@@ -1,0 +1,39 @@
+{
+  "model_name": "Ridge Regression",
+  "target": "charges",
+  "features": [
+    "age",
+    "bmi",
+    "children",
+    "sex",
+    "smoker",
+    "region"
+  ],
+  "best_ridge_alpha": 0.1,
+  "cv_best_rmse": 6123.332084236481,
+  "test_metrics": {
+    "OLS": {
+      "R2": 0.7835929767120722,
+      "Adjusted_R2": 0.7769085898923679,
+      "MAE": 4181.194473753652,
+      "MSE": 33596915.85136148,
+      "RMSE": 5796.284659276275
+    },
+    "Ridge": {
+      "R2": 0.783563330948802,
+      "Adjusted_R2": 0.7768780284298461,
+      "MAE": 4182.386166709884,
+      "MSE": 33601518.31850328,
+      "RMSE": 5796.681664409672
+    }
+  },
+  "diagnostics": {
+    "breusch_pagan": 73.64304294404741,
+    "breusch_pagan_p_value": 9.360116729963886e-18,
+    "shapiro_statistic": 0.8943999203625853,
+    "shapiro_p_value": 1.8557165008990392e-26,
+    "condition_number_transformed_X": 3.124378517855182
+  },
+  "selection_note": "Ridge selected using training-set cross-validation RMSE.",
+  "diagnostics_note": "Residual assumption diagnostics are computed for OLS; VIF uses the shared transformed training predictors."
+}
